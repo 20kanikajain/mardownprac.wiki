@@ -1,4 +1,4 @@
-# Welcome to the mardownprac wiki!
+![aayansh](MRV_20200922_14_05_47.jpg)# Welcome to the mardownprac wiki!
 
 ## How to create  a table in Markdown
 |  Student ID  |  Student name  |   student batch no   |
